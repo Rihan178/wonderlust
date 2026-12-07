@@ -20,12 +20,11 @@
         </div>
     </div>
     <%if(currUser && listing.owner.equals(currUser._id)){%>
- <div class="btns mb-3">
+    <div class="btns mb-3">
         <a href="/listing/<%=listing._id%>/edit" class="btn btn-dark edit-btn">Edit</a>
-
-    <form method ="post" action="/listing/<%=listing._id%>?_method=delete">
-        <button class="btn btn-dark offset-5">Delete</button>
-    </form>
+        <form method ="post" action="/listing/<%=listing._id%>?_method=delete">
+            <button class="btn btn-dark">Delete</button>
+        </form>
     </div>
     <%}%>
     <div class="col-8 mb-3 show-content" >
